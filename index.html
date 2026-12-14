@@ -6,6 +6,8 @@
 <title>ISLAH-Q | Adakah ini memberi, atau saya kehilangan diri?</title>
 <meta name="description" content="ISLAH-Q ialah kit refleksi empat soalan untuk membezakan pengorbanan diri yang tulen (ithār) daripada pengabaian diri.">
 <meta name="theme-color" content="#263B4A">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon-192.png">
 
 <link rel="stylesheet" href="style.css">
 </head>
@@ -247,5 +249,12 @@
 </footer>
 
 <script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./sw.js").catch(function (e) { console.warn("SW gagal didaftar:", e); });
+  });
+}
+</script>
 </body>
 </html>
